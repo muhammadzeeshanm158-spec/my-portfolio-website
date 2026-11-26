@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 
 // ========= PUBLIC LAYOUT =========
@@ -14,6 +14,12 @@ import Experience from "./components/sections/Experience";
 import Education from "./components/sections/Education";
 import Contact from "./components/sections/Contact";
 import SocialLinks from "./components/sections/SocialLinks";
+
+// ========= WHATSAPP BUTTON =========
+import WhatsAppButton from "./pages/WhatsappButton";
+
+// ========= ANIMATED INTRO =========
+import AnimatedIntro from "./components/AnimatedIntro";
 
 const FullHome = () => (
   <>
@@ -39,8 +45,13 @@ const NotFoundPage = () => (
 );
 
 function App() {
+  const [showIntro, setShowIntro] = useState(true);
+
   return (
     <Router>
+      {/* ✅ Intro - Sirf pehli baar 2.5 sec dikhega! */}
+      {showIntro && <AnimatedIntro onFinish={() => setShowIntro(false)} />}
+
       <Routes>
         {/* PUBLIC - Ye sab public dekhega */}
         <Route path="/" element={<><Header /><FullHome /><Footer /></>} />
@@ -53,6 +64,9 @@ function App() {
         <Route path="/contact" element={<><Header /><Contact /><Footer /></>} />
         <Route path="*" element={<NotFoundPage />} />
       </Routes>
+
+      {/* ✅ Floating WhatsApp Button - Har page pe dikhega! */}
+      <WhatsAppButton />
     </Router>
   );
 }

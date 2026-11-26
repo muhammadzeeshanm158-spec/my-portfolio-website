@@ -14,6 +14,9 @@ import Education from "../components/sections/Education";
 import Contact from "../components/sections/Contact";
 import SocialLinks from "../components/sections/SocialLinks";
 
+// ========= WHATSAPP BUTTON =========
+import WhatsAppButton from "../components/WhatsAppButton";
+
 const Home = () => {
   return (
     <>
@@ -27,6 +30,9 @@ const Home = () => {
       <SocialLinks />
       <Contact />
       <Footer />
+
+      {/* ✅ Floating WhatsApp Button - Har page pe dikhega! */}
+      <WhatsAppButton />
     </>
   );
 };

@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaHeart } from 'react-icons/fa';
+import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { FaArrowUpRightFromSquare } from 'react-icons/fa6';
 import { Link } from 'react-router-dom';
 
@@ -19,12 +19,15 @@ const Footer = () => {
 
           {/* LEFT: Logo + Bio */}
           <div className="text-center lg:text-left order-1">
-            <Link to="/" className="text-xl sm:text-2xl font-extrabold inline-flex">
-              <span className="bg-white text-gray-900 px-2 py-1 rounded-md">MZ</span>
+            <Link to="/" className="text-xl sm:text-2xl font-extrabold inline-flex items-center">
+              <span className="bg-white text-gray-900 px-2.5 py-1 rounded-md">MZ</span>
               <span className="ml-2">Portfolio</span>
             </Link>
             <p className="text-gray-400 mt-4 max-w-sm mx-auto lg:mx-0 text-sm sm:text-base leading-relaxed">
-              MERN Stack Developer. I build fast & modern web apps with clean code.
+              MERN Stack Developer. I build fast, modern and AI-powered web apps with clean code.
+            </p>
+            <p className="text-gray-500 mt-3 text-xs sm:text-sm">
+              Karachi, Pakistan • Available for freelance
             </p>
           </div>
 
@@ -44,8 +47,8 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* RIGHT: Social Icons — Gmail hata diya! */}
-          <div className="flex flex-col items-center lg:items-end gap-5 order-3">
+          {/* RIGHT: Social Icons */}
+          <div className="flex flex-col items-center lg:items-end gap-4 order-3">
             <div className="flex items-center gap-3 sm:gap-4">
               <a href="https://github.com/muhammadzeeshanm158-spec?tab=repositories" target="_blank" rel="noreferrer"
                  className="bg-gray-800 p-3 rounded-full hover:bg-white hover:text-black transition-all hover:scale-110 active:scale-95 touch-manipulation"
@@ -58,7 +61,7 @@ const Footer = () => {
                 <FaLinkedin size={18} />
               </a>
             </div>
-            <p className="text-gray-500 text-xs sm:text-sm lg:hidden text-center">
+            <p className="text-gray-500 text-xs sm:text-sm text-center lg:text-right">
               Connect with me
             </p>
           </div>
@@ -67,8 +70,8 @@ const Footer = () => {
         {/* Bottom Line */}
         <div className="border-t border-gray-800 mt-10 sm:mt-12 pt-6 sm:pt-8 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs sm:text-sm text-gray-500 text-center sm:text-left">
           <p>© {new Date().getFullYear()} Muhammad Zeeshan. All rights reserved.</p>
-          <p className="flex items-center gap-1.5">
-            Made with <FaHeart className="text-red-500 animate-pulse" /> in Karachi, Pakistan
+          <p>
+            Made in Karachi, Pakistan
           </p>
         </div>
       </div>

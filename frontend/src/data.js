@@ -4,7 +4,7 @@ export const educationData = [
   {
     id: 2,
     degree: "Commerce",
-    institution: "Govt Degree College Buffer Zone Karachi",
+    institution: "Govt Degree Boys College Buffer Zone Karachi",
     start_year: 2024,
     end_year: 2026,
     description: "Intermediate in Commerce from Govt Degree College Buffer Zone. Combining academic knowledge of business and finance with a passion for Full Stack Development. Learning how commerce and technology work together"
@@ -18,7 +18,7 @@ export const experienceData = [
     company_name: "Digicop Solution",
     start_date: "2025-12-08T19:00:00.000Z",
     end_date: null,
-    description: "Building modern full-stack web applications for clients using MERN Stack.\n\n- Developed 10+ responsive portfolio and business websites with React.js & Tailwind CSS\n- Created secure REST APIs with Node.js, 【entity-Express¦canonical_name=Express】.js & JWT Authentication\n- Designed Admin Dashboards with complete CRUD for managing portfolio content\n- Integrated MySQL and 【entity-MongoDB¦canonical_name=MongoDB】 databases with optimized queries\n- Improved website loading speed and SEO performance\n- Managing deployments on Vercel and client hosting"
+    description: "Building modern full-stack web applications for clients using MERN Stack.\n\n- Developed 10+ responsive portfolio and business websites with React.js & Tailwind CSS\n- Created secure REST APIs with Node.js, Express.js & JWT Authentication\n- Designed Admin Dashboards with complete CRUD for managing portfolio content\n- Integrated MySQL and MongoDB databases with optimized queries\n- Improved website loading speed and SEO performance\n- Managing deployments on Vercel and client hosting"
   }
 ];
 
@@ -26,33 +26,39 @@ export const projectsData = [
   {
     id: 3,
     title: "Civic-Pulse",
-    description: "Civic Pulse is a full-stack civic issue reporting and management platform that empowers citizens to report local problems like potholes garbage streetlights water leakage and infrastructure issues directly to authorities. Users can report issues with photos live location category and priority track status from submitted to in-progress to resolved and get real-time updates.\n\nThe platform includes geolocation-based reporting image upload upvoting system, comment threads status tracking admin dashboard for authorities to assign, manage and resolve complaints, and analytics for monitoring civic performance.\n\nBuilt with Angular & Tailwind CSS for a clean, responsive and user-friendly frontend and Node.js 【entity-Express¦canonical_name=Express】 & MySQL for a secure and scalable backend, Civic Pulse ensures transparent communication faster issue resolution and stronger citizen-government collaboration for building smarter cities.",
+    description:
+      "Civic Pulse is a full-stack civic issue reporting and management platform that empowers citizens to report local problems like potholes garbage streetlights water leakage and infrastructure issues directly to authorities. Users can report issues with photos live location category and priority track status from submitted to in-progress to resolved and get real-time updates.\n\nThe platform includes geolocation-based reporting image upload upvoting system, comment threads status tracking admin dashboard for authorities to assign, manage and resolve complaints, and analytics for monitoring civic performance.\n\nBuilt with Angular & Tailwind CSS for a clean, responsive and user-friendly frontend and Node.js, Express & MySQL for a secure and scalable backend, Civic Pulse ensures transparent communication faster issue resolution and stronger citizen-government collaboration for building smarter cities.",
     tech_stack: "Mern Stack",
     image_url: "/projects/CivicPulse.jpg",
-    github_link: "https://github.com/muhammadzeeshanm158-spec/CivicPulse-Mern-Stack-project",
+    github_link:
+      "https://github.com/muhammadzeeshanm158-spec/CivicPulse-Mern-Stack-project",
     live_link: "",
-    created_at: "2026-10-21T05:43:48.000Z"
+    created_at: "2026-10-21T05:43:48.000Z",
   },
   {
     id: 2,
     title: "Project-Management-Tool",
-    description: "Project Management Tool is a full-stack task and team collaboration platform that allows users to create projects, assign tasks track progress and manage deadlines efficiently. The platform includes Kanban boards, drag-and-drop task management, role-based access real-time notifications file sharing and activity tracking for complete project visibility.\n\nBuilt with Angular & Tailwind CSS for a fast responsive and intuitive frontend and Node.js 【entity-Express¦canonical_name=Express】 & MySQL for a secure and scalable backend, the tool ensures smooth performance, secure authentication and seamless collaboration for teams to deliver projects on time.",
+    description:
+      "Project Management Tool is a full-stack task and team collaboration platform that allows users to create projects, assign tasks track progress and manage deadlines efficiently. The platform includes Kanban boards, drag-and-drop task management, role-based access real-time notifications file sharing and activity tracking for complete project visibility.\n\nBuilt with Angular & Tailwind CSS for a fast responsive and intuitive frontend and Node.js, Express & MySQL for a secure and scalable backend, the tool ensures smooth performance, secure authentication and seamless collaboration for teams to deliver projects on time.",
     tech_stack: "Full Stack",
     image_url: "/projects/project-management-tool.jpg",
-    github_link: "https://github.com/muhammadzeeshanm158-spec/project_management_tool_code_alpha",
+    github_link:
+      "https://github.com/muhammadzeeshanm158-spec/project_management_tool_code_alpha",
     live_link: "",
-    created_at: "2026-10-21T05:10:45.000Z"
+    created_at: "2026-10-21T05:10:45.000Z",
   },
   {
     id: 1,
     title: "Bus-Tracking-Booking-App",
-    description: "Bus Tracking & Booking App is a full-stack real-time bus management system that allows users to search book and track buses live The platform includes real-time GPS tracking, seat selection secure booking and admin control for managing routes and buses Built with Angular & Tailwind CSS for a fast, responsive frontend and Node.js, 【entity-Express¦canonical_name=Express】 & MySQL for a robust backend the app ensures smooth performance secure payments and accurate tracking for a seamless travel experience.",
+    description:
+      "Bus Tracking & Booking App is a full-stack real-time bus management system that allows users to search book and track buses live The platform includes real-time GPS tracking, seat selection secure booking and admin control for managing routes and buses Built with Angular & Tailwind CSS for a fast, responsive frontend and Node.js, Express & MySQL for a robust backend the app ensures smooth performance secure payments and accurate tracking for a seamless travel experience.",
     tech_stack: "Full-Stack",
     image_url: "/projects/bus-tracking-booking-app.jpg",
-    github_link: "https://github.com/muhammadzeeshanm158-spec/bus-tracking-booking-app",
+    github_link:
+      "https://github.com/muhammadzeeshanm158-spec/bus-tracking-booking-app",
     live_link: "",
-    created_at: "2026-10-21T04:37:43.000Z"
-  }
+    created_at: "2026-10-21T04:37:43.000Z",
+  },
 ];
 
 export const aboutData = {

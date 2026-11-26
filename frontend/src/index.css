@@ -1,13 +1,66 @@
 @import "tailwindcss";
-@import "tailwindcss";
 
-/* 👈 Tailwind v4 ke liye ye 1 line MUST hai class-based dark mode ke liye */
-/* @custom-variant dark (&:is(.dark *)); */
+@custom-variant dark (&:where(.dark, .dark *));
 
+/* ✅ Dark Mode - Global Fix - Poori site ke liye! */
+.dark body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
 
+/* White cards -> Dark */
+.dark .bg-white {
+  background-color: #1a1a1a !important;
+  border-color: #2a2a2a !important;
+}
 
+/* Light gray sections -> Dark */
+.dark .bg-gray-50 {
+  background-color: #111111 !important;
+}
 
+.dark .bg-gray-100 {
+  background-color: #1a1a1a !important;
+}
 
+/* Black text -> White */
+.dark .text-gray-900 {
+  color: #ffffff !important;
+}
+
+.dark .text-gray-700 {
+  color: #d1d5db !important;
+}
+
+.dark .text-gray-600 {
+  color: #9ca3af !important;
+}
+
+.dark .text-gray-500 {
+  color: #9ca3af !important;
+}
+
+/* Borders */
+.dark .border-gray-100 {
+  border-color: #2a2a2a !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #333333 !important;
+}
+
+/* Inputs - Form */
+.dark input,
+.dark textarea {
+  background-color: #1a1a1a !important;
+  color: #ffffff !important;
+  border-color: #333333 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #6b7280 !important;
+}
 
 /* Chrome autofill blue background hatane ke liye */
 input:-webkit-autofill,
@@ -16,6 +69,13 @@ input:-webkit-autofill:focus {
   -webkit-box-shadow: 0 0 0px 1000px white inset !important;
   -webkit-text-fill-color: black !important;
   transition: background-color 5000s ease-in-out 0s;
+}
+
+.dark input:-webkit-autofill,
+.dark input:-webkit-autofill:hover,
+.dark input:-webkit-autofill:focus {
+  -webkit-box-shadow: 0 0 0px 1000px #1a1a1a inset !important;
+  -webkit-text-fill-color: white !important;
 }
 
 /* Disable Text Selection */
@@ -30,7 +90,6 @@ input:-webkit-autofill:focus {
 @media print {
   body { display: none; }
 }
-
 
 /* ===== GLOBAL RESPONSIVE FIXES ===== */
 * {

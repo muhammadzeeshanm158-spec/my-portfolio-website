@@ -4,6 +4,7 @@ import {
   FaMapMarkerAlt,
   FaEnvelope,
   FaPhone,
+  FaWhatsapp,
 } from "react-icons/fa";
 import toast, { Toaster } from "react-hot-toast";
 
@@ -29,13 +30,16 @@ const Contact = () => {
       web3FormData.append("name", formData.name);
       web3FormData.append("email", formData.email);
 
-      // ✅ Subject — Email ki Subject line!
-      web3FormData.append("subject", `New Lead: ${formData.name} - ${formData.subject}`);
+      // Subject - Email subject line
+      web3FormData.append(
+        "subject",
+        `New Lead: ${formData.name} - ${formData.subject}`,
+      );
 
-      // ✅ Subject — Body me ek baar!
+      // Subject - Body once
       web3FormData.append("Project Subject", formData.subject);
 
-      // ✅ Message — Sirf message! Double nahi!
+      // Message - Only message
       web3FormData.append("message", formData.message);
 
       web3FormData.append("from_name", "Portfolio Website");
@@ -132,10 +136,21 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="mt-8 sm:mt-10 bg-gray-50 rounded-xl sm:rounded-2xl p-4 sm:p-5">
+              {/* ✅ WhatsApp Button - Left Side */}
+              <a
+                href="https://wa.me/923232105875?text=Hello%20Zeeshan!%20I%20want%20to%20build%20a%20website."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full mt-6 bg-[#25D366] text-white py-3.5 rounded-full font-medium flex items-center justify-center gap-2 hover:bg-[#20bd5a] active:scale-[0.98] transition-all text-sm sm:text-base"
+              >
+                <FaWhatsapp size={20} /> Chat on WhatsApp
+              </a>
+
+              <div className="mt-6 bg-gray-50 rounded-xl sm:rounded-2xl p-4 sm:p-5">
                 <p className="text-sm font-bold text-gray-900">Response Time</p>
                 <p className="text-xs sm:text-sm text-gray-500 mt-1 leading-relaxed">
-                  Usually within 24 hours. Your message goes directly to my Gmail.
+                  Usually within 24 hours. Your message goes directly to my
+                  Gmail.
                 </p>
               </div>
             </div>
@@ -223,3 +238,4 @@ const Contact = () => {
 };
 
 export default Contact;
+
